@@ -10,8 +10,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.5.10",
-    "astro": "^4.6.1",
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.5.5",
     "ninja-keys": "^1.2.2",
     "typescript": "^5.4.5"
   }
